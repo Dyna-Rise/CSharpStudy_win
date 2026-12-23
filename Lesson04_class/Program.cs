@@ -5,16 +5,17 @@
         static void Main(string[] args)
         {
             //player1のインスタンスを作り、名前と体力を代入
-            Player player1 = new Player();
-            player1.name = "たかし";
-            player1.hp = 100;
+            Player player1 = new Player("たかし",100);
+            //player1.name = "たかし";
+            //player1.hp = 100;
 
             player1.Attack(); //player1が攻撃する
 
             //player2のインスタンスを作り、名前と体力を代入
             Player player2 = new Player();
-            player2.name = "ひろし";
-            player2.hp = 50;
+            player2.Name = "ひろし";
+            player2.SetHp(50);
+            player2.Hp = 150;
 
             player2.Defense(); //player2が防御する
 
