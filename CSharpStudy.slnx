@@ -2,4 +2,5 @@
   <Project Path="Lesson01_Hello/Lesson01_Hello.csproj" />
   <Project Path="Lesson02_if/Lesson02_if.csproj" Id="617e9529-9247-4bfd-bd10-0c3b51b6229d" />
   <Project Path="Lesson03_loop/Lesson03_loop.csproj" Id="d6bdbd2a-5b4e-4768-8da7-8dba2581a842" />
+  <Project Path="Lesson04_class/Lesson04_class.csproj" Id="2f1301e1-384e-46c3-9644-19dbf81f8d45" />
 </Solution>
