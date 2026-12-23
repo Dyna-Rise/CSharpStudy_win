@@ -26,6 +26,16 @@
             //enemy1の攻撃
             enemy1.Attack();
 
+            Warrior warrior1 = new Warrior();
+            warrior1.Name = "まもる";
+            warrior1.Attack();
+            warrior1.HyperAttack();
+
+            Mage mage1 = new Mage();
+            mage1.Name = "ちひろ";
+            mage1.Attack();
+            mage1.MagicAttack();
+
         }
     }
 }

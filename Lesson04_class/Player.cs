@@ -74,11 +74,11 @@ namespace Lesson04_class
         }
 
         //攻撃メソッド
-        public void Attack()
+        public virtual void Attack()
         {
             Console.WriteLine(this.name + "は攻撃した");
         }
-
+        
         //防御メソッド
         public void Defense()
         {
