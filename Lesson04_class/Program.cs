@@ -4,6 +4,8 @@
     {
         static void Main(string[] args)
         {
+            Player.DisplayGameStatus();
+
             //player1のインスタンスを作り、名前と体力を代入
             Player player1 = new Player("たかし",100);
             //player1.name = "たかし";
@@ -35,6 +37,9 @@
             mage1.Name = "ちひろ";
             mage1.Attack();
             mage1.MagicAttack();
+
+            Player.gameStatus = "GameEnd";
+            Player.DisplayGameStatus();
 
         }
     }

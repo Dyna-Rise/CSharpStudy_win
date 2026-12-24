@@ -6,6 +6,8 @@ namespace Lesson04_class
 {
     internal class Player
     {
+        public static string gameStatus = "Playing";
+
         private string name; //プレイヤーの名前
         private int hp; //プレイヤーの体力
 
@@ -84,5 +86,12 @@ namespace Lesson04_class
         {
             Console.WriteLine(this.name + "は防御した");
         }
+
+
+        public static void DisplayGameStatus()
+        {
+            Console.WriteLine("現在のゲームステータス：" + gameStatus);
+        }
+
     }
 }
